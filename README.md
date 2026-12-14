@@ -338,6 +338,7 @@ int main()
   Decrease i by 1 and go back to Step 6.
 ### Step 8:
   Stop
+
 #program:
 #include <stdio.h>
 
@@ -362,6 +363,7 @@ int main()
 
     return 0;
 }
+
 #output:<img width="758" height="458" alt="Screenshot 2026-12-14 223751" src="https://github.com/user-attachments/assets/bb7f4645-71e1-4ca7-a737-f24cebc7c817" />
 
 
